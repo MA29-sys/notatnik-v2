@@ -23,6 +23,10 @@ Przyporządkowanie wskazuje, gdzie zdanie powinno być zapisane, nie potwierdza 
 
 W repozytorium 4.2 pozostawiono wymagane dwa pliki konstytucji i decyzji oraz ten README; `AGENTS.md` jest tu nazwą kategorii reguł w ćwiczeniu, a nie dodanym plikiem.
 
+## Weryfikacja dokumentów
+
+1 grudnia 2026 r. sprawdzono strukturę plików i historię poleceniami PowerShell/Git: konstytucja ma 6 punktów, ADR zawiera cztery wymagane sekcje, tabela README ma 12 sklasyfikowanych zdań, oba niejednoznaczne zdania mają objaśnione warunki, a odnośnik Spec Kit ma datę sprawdzenia. Zweryfikowano też, że pierwszy commit `315c924` zawiera dokładnie dwa wymagane pliki, a aktualny commit zawiera tylko dokumentację i żadnego kodu. Wszystkie asercje przeszły; nie jest to dowód samodzielnego napisania dokumentów przez ucznia.
+
 ## Zasada z szablonu Spec Kit
 
 Szablon konstytucji [GitHub Spec Kit](https://raw.githubusercontent.com/github/spec-kit/main/templates/constitution-template.md), sprawdzony **1 grudnia 2026 r.**, podaje przykład: „Every library exposes functionality via CLI”. Wymóg CLI byłby bez sensu dla tego notatnika jako aplikacji desktopowej z interfejsem graficznym: wymuszałby drugi, niepotrzebny sposób obsługi zamiast rozwiązywać potrzebę użytkownika.

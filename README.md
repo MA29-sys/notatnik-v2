@@ -30,3 +30,36 @@ W repozytorium 4.2 pozostawiono wymagane dwa pliki konstytucji i decyzji oraz te
 ## Zasada z szablonu Spec Kit
 
 Szablon konstytucji [GitHub Spec Kit](https://raw.githubusercontent.com/github/spec-kit/main/templates/constitution-template.md), sprawdzony **1 grudnia 2026 r.**, podaje przykład: „Every library exposes functionality via CLI”. Wymóg CLI byłby bez sensu dla tego notatnika jako aplikacji desktopowej z interfejsem graficznym: wymuszałby drugi, niepotrzebny sposób obsługi zamiast rozwiązywać potrzebę użytkownika.
+
+## Zadanie 4.3 — specyfikacja notatnika
+
+Specyfikacja jest w [`specs/001-notatnik/spec.md`](specs/001-notatnik/spec.md). Zawiera sześć wymaganych części, a kryteria podają sytuację, oczekiwany wynik i sposób sprawdzenia. Używa formatu danych z decyzji 0001 (JSON); istniejące `notatki.md` i zachowanie wobec uszkodzonego lub nieznanego formatu pozostają jawnie oznaczone jako pytania, zamiast być rozstrzygane po cichu. Spec i README przygotował asystent; nie są przedstawiane jako tekst napisany samodzielnie przez ucznia.
+
+### Pięć zdań jako sprawdzalne kryteria
+
+1. **Polskie znaki:** Kiedy zapiszę tytuł „Żółć” i treść „Zażółć gęślą jaźń”, to po ponownym uruchomieniu znaki nadal będą poprawne. **Sprawdzenie:** porównać tekst na liście z plikiem danych.
+2. **Aktualna lista:** Kiedy zapiszę pięć notatek, to lista zawiera wszystkie pięć, najnowszą na górze. **Sprawdzenie:** porównać liczbę i kolejność z rekordami w pliku.
+3. **Bezpieczny zapis:** Kiedy zapis się nie powiedzie, to program pokaże błąd, nie potwierdzi sukcesu i zachowa poprzednie notatki. **Sprawdzenie:** wywołać błąd zapisu po zapisaniu istniejącej notatki i porównać listę oraz plik przed i po.
+4. **Pusta notatka:** Kiedy tytuł albo treść jest pusta lub zawiera tylko białe znaki, to wpis nie zostanie zapisany. **Sprawdzenie:** wypróbować oba puste pola osobno i potwierdzić brak zmiany listy oraz pliku. Zdecydowano jawnie, że brak któregokolwiek pola oznacza pustą notatkę.
+5. **Po ponownym uruchomieniu:** Kiedy zapiszę notatkę i uruchomię program ponownie, to wpis nadal jest na liście z tym samym tytułem i treścią. **Sprawdzenie:** porównać listę oraz plik danych przed zamknięciem i po ponownym uruchomieniu.
+
+### Rozsortowanie promptu z pokazu
+
+Klasyfikacja opiera się na promptcie `Fiszki` z lekcji [Budowa aplikacji z agentem](https://ttcmd.vercel.app/moduly/02-warsztat/na-zywo-agent-buduje-aplikacje); opisuje rodzaj treści, nie twierdzi, że w pokazie faktycznie zapisano te informacje w osobnych plikach.
+
+| Część promptu | Docelowy plik | Co do niego należy |
+|---|---|---|
+| Nazwa „Fiszki”, aplikacja do nauki słownictwa; tworzenie i kasowanie zestawów; dodawanie, edycja i usuwanie kart; przebieg powtórki i ocena odpowiedzi; interwały; zachowanie danych między uruchomieniami; liczba zestawów startowych | `spec.md` | Cel, zakres i zachowania produktu. |
+| C#/.NET 8, WPF, Windows; nazwa projektu i katalog roboczy; zakaz dodatkowych pakietów bez uzasadnienia | `plan.md` | Ograniczenia technologiczne i wykonawcze (wymóg pakietu jest warunkowy). |
+| „Nie zadawaj pytań”; przy niedookreśleniu zapisuj wybór i odrzuconą alternatywę w `DECISIONS.md`; koniec pracy po poprawnym `dotnet build` i uruchomieniu `dotnet run` | `tasks.md` | Sposób postępowania, ślad decyzji i sprawdzalna bramka końca. |
+| Brak zdań o niezmiennych zasadach prywatności, bezpieczeństwa czy granic produktu | `konstytucja.md` | Prompt nie dostarczał treści konstytucji; nie wolno dopisywać jej wstecz jako cytatu. |
+
+Prompt nie miał wcale konstytucji, więc format danych, algorytm powtórek, struktura i wygląd zostały pozostawione jako decyzje agentów — kursowy opis mówi, że uzasadnienia trafiły do trzech plików `DECISIONS.md`, ale ich kopie nie są dostępne w tym repozytorium i nie przypisuję im niezweryfikowanych szczegółów.
+
+### Przegląd specyfikacji
+
+Pierwsza wersja specyfikacji jest w commicie `678f020`. Świeży czytelnik otrzymał wyłącznie konstytucję i specyfikację; kompletny raport z przewidywanymi plikami, szczegółami do planu i pytaniami jest w [`specs/001-notatnik/review.md`](specs/001-notatnik/review.md). Po recenzji doprecyzowano format i lokalizację danych jako kontrakt dla użytkownika oraz zachowano otwarte decyzje w sekcji „Do ustalenia”. Nie dodano kodu ani nie wysłano formularza do nauczyciela.
+
+## Zadanie 4.4
+
+Nie znaleziono zadania 4.4 na sprawdzonym indeksie kursu. Nie dopisano treści na podstawie przypuszczeń i nie wysłano formularza.

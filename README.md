@@ -1,4 +1,4 @@
-# Notatnik-v2 — zadanie 4.2
+# Notatnik-v2 — zadania 4.2 i 4.3
 
 To repozytorium zaczęło się od konstytucji i pierwszego zapisu decyzji, bez projektu aplikacji i bez kodu. Pierwszy commit zawierał wyłącznie `konstytucja.md` i `decyzje/0001-format-pliku-notatek.md`. Dokumenty przygotował asystent na prośbę użytkownika o samodzielne opracowanie treści; historyczne fakty o notatniku z Budowy 2 sprawdzono w historii repozytorium 3.2, a uzasadnienie alternatyw w ADR jest jawnie oznaczoną rekonstrukcją.
 
@@ -33,7 +33,7 @@ Szablon konstytucji [GitHub Spec Kit](https://raw.githubusercontent.com/github/s
 
 ## Zadanie 4.3 — specyfikacja notatnika
 
-Specyfikacja jest w [`specs/001-notatnik/spec.md`](specs/001-notatnik/spec.md). Zawiera sześć wymaganych części, a kryteria podają sytuację, oczekiwany wynik i sposób sprawdzenia. Używa formatu danych z decyzji 0001 (JSON); istniejące `notatki.md` i zachowanie wobec uszkodzonego lub nieznanego formatu pozostają jawnie oznaczone jako pytania, zamiast być rozstrzygane po cichu. Spec i README przygotował asystent; nie są przedstawiane jako tekst napisany samodzielnie przez ucznia.
+Specyfikacja jest w [`specs/001-notatnik/spec.md`](specs/001-notatnik/spec.md). Zawiera sześć wymaganych części, a kryteria podają sytuację, oczekiwany wynik i sposób sprawdzenia. Używa formatu danych z decyzji 0001 (JSON). W pierwszej wersji kwestie migracji `notatki.md` i zachowania wobec uszkodzonego formatu zostały jawnie pozostawione do ustalenia. Spec i README przygotował asystent; nie są przedstawiane jako tekst napisany samodzielnie przez ucznia.
 
 ### Pięć zdań jako sprawdzalne kryteria
 
@@ -58,7 +58,11 @@ Prompt nie miał wcale konstytucji, więc format danych, algorytm powtórek, str
 
 ### Przegląd specyfikacji
 
-Pierwsza wersja specyfikacji jest w commicie `678f020`. Świeży czytelnik otrzymał wyłącznie konstytucję i specyfikację; kompletny raport z przewidywanymi plikami, szczegółami do planu i pytaniami jest w [`specs/001-notatnik/review.md`](specs/001-notatnik/review.md). Po recenzji doprecyzowano format i lokalizację danych jako kontrakt dla użytkownika oraz zachowano otwarte decyzje w sekcji „Do ustalenia”. Nie dodano kodu ani nie wysłano formularza do nauczyciela.
+Pierwsza wersja specyfikacji jest w commicie `678f020`. Świeży czytelnik otrzymał wyłącznie konstytucję i specyfikację; kompletny raport z przewidywanymi plikami, szczegółami do planu i pytaniami jest w [`specs/001-notatnik/review.md`](specs/001-notatnik/review.md). Po recenzji doprecyzowano format i lokalizację danych jako kontrakt dla użytkownika; dalsze otwarte decyzje zamknięto przed planowaniem, zgodnie z lekcją 4e.
+
+### Domknięcie specyfikacji przed planem
+
+Otwarte kwestie z sekcji „Do ustalenia” rozstrzygnięto w [`decyzje/0002-ochrona-i-migracja-danych.md`](decyzje/0002-ochrona-i-migracja-danych.md), [`decyzje/0003-czas-i-kolejnosc-notatek.md`](decyzje/0003-czas-i-kolejnosc-notatek.md) i [`decyzje/0004-reguly-wprowadzania-notatek.md`](decyzje/0004-reguly-wprowadzania-notatek.md). Sekcja „Do ustalenia” jest teraz pusta: specyfikacja określa migrację, obsługę błędnych danych, czas, białe znaki, limity, duplikaty oraz zachowanie formularza i testów. Repozytorium jest gotowe do utworzenia planu w świeżej sesji; planu ani kodu jeszcze nie dodano. Zgłoszenie zadania 4.3 formularzem dla nauczyciela zostało wysłane.
 
 ## Zadanie 4.4
 
